@@ -1,0 +1,15 @@
+/workspaces/Module4Lab/Mod4Lab/bin/Debug/net8.0/Mod4Lab
+/workspaces/Module4Lab/Mod4Lab/bin/Debug/net8.0/Mod4Lab.deps.json
+/workspaces/Module4Lab/Mod4Lab/bin/Debug/net8.0/Mod4Lab.runtimeconfig.json
+/workspaces/Module4Lab/Mod4Lab/bin/Debug/net8.0/Mod4Lab.dll
+/workspaces/Module4Lab/Mod4Lab/bin/Debug/net8.0/Mod4Lab.pdb
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.AssemblyInfoInputs.cache
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.AssemblyInfo.cs
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.csproj.CoreCompileInputs.cache
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.sourcelink.json
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.dll
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/refint/Mod4Lab.dll
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.pdb
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/Mod4Lab.genruntimeconfig.cache
+/workspaces/Module4Lab/Mod4Lab/obj/Debug/net8.0/ref/Mod4Lab.dll
